@@ -1,0 +1,10 @@
+{
+    "KPlugin": {
+        "Name": "VLC Auto Pause on Unfocus",
+        "Description": "Automatically pause VLC when its window loses focus and resume when focused.",
+        "Id": "vlc_auto_pause",
+        "Version": "1.0",
+        "Author": "Gemini",
+        "License": "MIT"
+    }
+}
